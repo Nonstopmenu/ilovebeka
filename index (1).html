@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Бекзат, тебе письмо 💌</title>
+  <meta property="og:title" content="Бекзат, тебе письмо 💌">
+  <meta property="og:description" content="Открой 🤍">
+  <meta name="theme-color" content="#ffd6e3">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💌</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;700&family=Marck+Script&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="fx"></canvas>
+  <div id="bg-hearts"></div>
+
+  <main class="scene" id="scene">
+    <p class="top-text">тебе письмо <span class="bounce">💌</span></p>
+
+    <div class="envelope" id="envelope" role="button" aria-label="Открыть письмо" tabindex="0">
+      <div class="env-back"></div>
+      <div class="env-paper"><span>♡</span></div>
+      <div class="env-pocket"></div>
+      <div class="env-flap"></div>
+      <div class="env-seal">❤</div>
+      <span class="sticker s1">✿</span>
+      <span class="sticker s2">♡</span>
+    </div>
+
+    <p class="tap-text" id="tapText">нажми, чтобы открыть</p>
+  </main>
+
+  <div class="letter-overlay" id="overlay">
+    <article class="letter" id="letter">
+      <span class="tape"></span>
+      <span class="deco d1">♡</span>
+      <span class="deco d2">✦</span>
+      <span class="deco d3">✿</span>
+
+      <p class="line to"><span class="label">Кому:</span> Бекзату 🤍</p>
+
+      <div class="body">
+        <p class="line">Ты самый лучший на свете</p>
+        <p class="line big">Я очень-очень сильно<br>тебя люблю</p>
+        <p class="line heart-line"><span class="beat">❤</span></p>
+      </div>
+
+      <p class="line from"><span class="label">От:</span> Айкосика 🎀</p>
+    </article>
+
+    <button class="again" id="again">прочитать ещё раз ♡</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
